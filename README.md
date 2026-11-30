@@ -25,7 +25,10 @@ Outside of research, I like building software and games.
 
 ## Tech Stack
 
-<img align="right" width="45%" src="assets/languages.svg" alt="Language percentages across public, non-fork repositories" />
+<picture>
+  <source media="(max-width: 900px)" srcset="assets/languages.svg" width="0" height="0" />
+  <img align="right" width="45%" src="assets/languages.svg" alt="Language percentages across public, non-fork repositories" />
+</picture>
 
 <div>
 
@@ -38,6 +41,11 @@ Outside of research, I like building software and games.
 | **Game Dev**&nbsp;&nbsp;&nbsp;&nbsp; | <img src="https://skillicons.dev/icons?i=godot,unity&theme=dark" alt="Godot, Unity" /> |
 
 </div>
+
+<picture>
+  <source media="not all and (max-width: 900px)" srcset="assets/languages.svg" width="0" height="0" />
+  <img width="400" src="assets/languages.svg" alt="Language percentages across public, non-fork repositories" />
+</picture>
 
 <!-- <br/>
 ## Background
