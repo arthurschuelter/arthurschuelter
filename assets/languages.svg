@@ -6,13 +6,13 @@
 <text x="24" y="57" fill="#a9a9b3" font-family="Arial, sans-serif" font-size="12">Public repositories</text>
 <clipPath id="bar"><rect x="24" y="72" width="412" height="9" rx="4.5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.0000" y="72" width="94.3923" height="9" fill="#bd93f9"/>
-<rect x="118.3923" y="72" width="77.9646" height="9" fill="#8be9fd"/>
-<rect x="196.3569" y="72" width="60.9220" height="9" fill="#50fa7b"/>
-<rect x="257.2789" y="72" width="38.1734" height="9" fill="#ffb86c"/>
-<rect x="295.4523" y="72" width="35.1653" height="9" fill="#ff79c6"/>
-<rect x="330.6176" y="72" width="31.3765" height="9" fill="#f1fa8c"/>
-<rect x="361.9941" y="72" width="74.0059" height="9" fill="#ff5555"/>
+<rect x="24.0000" y="72" width="94.3819" height="9" fill="#bd93f9"/>
+<rect x="118.3819" y="72" width="77.9561" height="9" fill="#8be9fd"/>
+<rect x="196.3380" y="72" width="60.9153" height="9" fill="#50fa7b"/>
+<rect x="257.2533" y="72" width="38.1693" height="9" fill="#ffb86c"/>
+<rect x="295.4226" y="72" width="35.1614" height="9" fill="#ff79c6"/>
+<rect x="330.5840" y="72" width="31.3731" height="9" fill="#f1fa8c"/>
+<rect x="361.9571" y="72" width="74.0429" height="9" fill="#ff5555"/>
 </g>
 <circle cx="29" cy="105" r="5" fill="#bd93f9"/>
 <text x="43" y="109" fill="#f8f8f2" font-family="Arial, sans-serif" font-size="13">C++</text>
