@@ -6,20 +6,20 @@
 <text x="24" y="57" fill="#a9a9b3" font-family="Arial, sans-serif" font-size="12">Public repositories</text>
 <clipPath id="bar"><rect x="24" y="72" width="412" height="9" rx="4.5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.0000" y="72" width="92.1002" height="9" fill="#bd93f9"/>
-<rect x="116.1002" y="72" width="78.7116" height="9" fill="#8be9fd"/>
-<rect x="194.8118" y="72" width="59.4427" height="9" fill="#50fa7b"/>
-<rect x="254.2545" y="72" width="37.2465" height="9" fill="#ffb86c"/>
-<rect x="291.5010" y="72" width="36.2230" height="9" fill="#ff79c6"/>
-<rect x="327.7240" y="72" width="34.3114" height="9" fill="#f1fa8c"/>
-<rect x="362.0354" y="72" width="73.9646" height="9" fill="#ff5555"/>
+<rect x="24.0000" y="72" width="91.9970" height="9" fill="#bd93f9"/>
+<rect x="115.9970" y="72" width="79.0850" height="9" fill="#8be9fd"/>
+<rect x="195.0821" y="72" width="59.3761" height="9" fill="#50fa7b"/>
+<rect x="254.4581" y="72" width="37.2048" height="9" fill="#ffb86c"/>
+<rect x="291.6629" y="72" width="36.1824" height="9" fill="#ff79c6"/>
+<rect x="327.8453" y="72" width="34.2729" height="9" fill="#f1fa8c"/>
+<rect x="362.1182" y="72" width="73.8818" height="9" fill="#ff5555"/>
 </g>
 <circle cx="29" cy="105" r="5" fill="#bd93f9"/>
 <text x="43" y="109" fill="#f8f8f2" font-family="Arial, sans-serif" font-size="13">C++</text>
-<text x="436" y="109" text-anchor="end" fill="#f8f8f2" font-family="Arial, sans-serif" font-size="13">22.4%</text>
+<text x="436" y="109" text-anchor="end" fill="#f8f8f2" font-family="Arial, sans-serif" font-size="13">22.3%</text>
 <circle cx="29" cy="134" r="5" fill="#8be9fd"/>
 <text x="43" y="138" fill="#f8f8f2" font-family="Arial, sans-serif" font-size="13">Python</text>
-<text x="436" y="138" text-anchor="end" fill="#f8f8f2" font-family="Arial, sans-serif" font-size="13">19.1%</text>
+<text x="436" y="138" text-anchor="end" fill="#f8f8f2" font-family="Arial, sans-serif" font-size="13">19.2%</text>
 <circle cx="29" cy="163" r="5" fill="#50fa7b"/>
 <text x="43" y="167" fill="#f8f8f2" font-family="Arial, sans-serif" font-size="13">Go</text>
 <text x="436" y="167" text-anchor="end" fill="#f8f8f2" font-family="Arial, sans-serif" font-size="13">14.4%</text>
@@ -34,5 +34,5 @@
 <text x="436" y="254" text-anchor="end" fill="#f8f8f2" font-family="Arial, sans-serif" font-size="13">8.3%</text>
 <circle cx="29" cy="279" r="5" fill="#ff5555"/>
 <text x="43" y="283" fill="#f8f8f2" font-family="Arial, sans-serif" font-size="13">Other</text>
-<text x="436" y="283" text-anchor="end" fill="#f8f8f2" font-family="Arial, sans-serif" font-size="13">18.0%</text>
+<text x="436" y="283" text-anchor="end" fill="#f8f8f2" font-family="Arial, sans-serif" font-size="13">17.9%</text>
 </svg>
