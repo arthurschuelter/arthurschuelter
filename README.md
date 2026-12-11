@@ -20,6 +20,7 @@ Outside of research, I like building software and games.
 - **milp-solver** — implementing flowshop batch scheduling models with Gurobi.
 - **gb-emulator** — Game Boy emulator in C++.
 - **bon mot.** — a tool for learning French.
+- **branch-and-price-bp** — exploring branch-and-price methods for bin packing optimization.
 - **Games** — jam games and side projects, on [itch.io](https://tururuca.itch.io/).
 <br/>
 
