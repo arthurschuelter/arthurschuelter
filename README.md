@@ -17,10 +17,11 @@ Outside of research, I like building software and games.
 
 ## What I’m Working On
 
-- **milp-solver** — implementing flowshop batch scheduling models with Gurobi.
-- **gb-emulator** — Game Boy emulator in C++.
-- **bon mot.** — a tool for learning French.
-- **branch-and-price-bp** — exploring branch-and-price methods for bin packing optimization.
+- **[MILP Solver](https://github.com/arthurschuelter/milp-solver)** — implementing flowshop batch scheduling models with Gurobi.
+- **[GB Emulator](https://github.com/arthurschuelter/gb-emulator)** — Game Boy emulator in C++.
+- **[bon mot.](https://github.com/arthurschuelter/bon-mot)** — a tool for learning French.
+- **[Branch-and-Price](https://github.com/arthurschuelter/branch-and-price-bp)** — exploring branch-and-price methods for bin packing optimization.
+- **[Plutus](https://github.com/arthurschuelter/plutus)** — investment tracker app.
 - **Games** — jam games and side projects, on [itch.io](https://tururuca.itch.io/).
 <br/>
 
