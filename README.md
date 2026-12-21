@@ -37,7 +37,7 @@ Outside of research, I like building software and games.
 | Category&nbsp;&nbsp;&nbsp;&nbsp; | Tools |
 | --- | :---: |
 | **Research & Optimization**&nbsp;&nbsp;&nbsp;&nbsp; | <img src="https://skillicons.dev/icons?i=py,cpp&theme=dark" alt="Python, C++" /> <img src="assets/gurobi.svg" width="48" height="48" alt="Gurobi" /> |
-| **Backend**&nbsp;&nbsp;&nbsp;&nbsp; | <img src="https://skillicons.dev/icons?i=go,ts&theme=dark" alt="Go, TypeScript" /> |
+| **Backend**&nbsp;&nbsp;&nbsp;&nbsp; | <img src="https://skillicons.dev/icons?i=go,nestjs&theme=dark" alt="Go, NestJS" /> |
 | **Frontend**&nbsp;&nbsp;&nbsp;&nbsp; | <img src="https://skillicons.dev/icons?i=react,vue&theme=dark" alt="React, Vue" /> |
 | **Data & Cloud**&nbsp;&nbsp;&nbsp;&nbsp; | <img src="https://skillicons.dev/icons?i=postgres,docker,gcp&theme=dark" alt="PostgreSQL, Docker, GCP" /> <!-- <img src="assets/airflow.svg" width="48" height="48" alt="Airflow" /> --> |
 | **Game Dev**&nbsp;&nbsp;&nbsp;&nbsp; | <img src="https://skillicons.dev/icons?i=godot,unity&theme=dark" alt="Godot, Unity" /> |
